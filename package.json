@@ -1,0 +1,36 @@
+{
+  "name": "hotel-story-ii",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"npm start\" \"vite\"",
+    "start": "tsx server.ts",
+    "build": "tsc --noEmit && vite build",
+    "test": "tsx --test game.test.ts systems.test.ts expansion.test.ts"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.0.2",
+    "@fastify/rate-limit": "^10.3.0",
+    "@fontsource/fraunces": "^5.2.7",
+    "@fontsource/nunito": "^5.2.7",
+    "argon2": "^0.44.0",
+    "fastify": "^5.6.2",
+    "lucide-react": "^0.548.0",
+    "pg": "^8.16.3",
+    "pixi.js": "^8.14.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tsx": "^4.20.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.15.5",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "concurrently": "^9.2.1",
+    "playwright": "^1.56.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.0"
+  }
+}

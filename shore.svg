@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 950" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#8fd0ea"/><stop offset=".6" stop-color="#fff0d6"/></linearGradient>
+  <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#7cc7d4"/><stop offset="1" stop-color="#3f8ea6"/></linearGradient>
+  <linearGradient id="sand" x2="0" y2="1"><stop stop-color="#f6e2b4"/><stop offset="1" stop-color="#e3c288"/></linearGradient>
+  <radialGradient id="puff" cx=".4" cy=".3" r=".8"><stop stop-color="#fff"/><stop offset="1" stop-color="#eee2d0"/></radialGradient>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dy="6" stdDeviation="6" flood-color="#4a2a1c" flood-opacity=".22"/></filter>
+  <g id="cloud" filter="url(#soft)" fill="url(#puff)"><circle cx="40" cy="42" r="26"/><circle cx="84" cy="28" r="40"/><circle cx="134" cy="40" r="30"/><rect x="14" y="40" width="152" height="32" rx="16"/></g>
+  <g id="palm" filter="url(#soft)"><path d="M-8 0Q-2-90 14-150L28-146Q12-90 10 0Z" fill="#a9754e"/><g fill="#5f9a68"><path d="M20-150Q-30-200-92-160Q-40-168 20-140Z"/><path d="M20-150Q60-214 124-178Q70-184 24-140Z"/><path d="M20-150Q-10-222-62-222Q-10-196 14-140Z"/><path d="M20-150Q94-150 104-96Q66-140 16-138Z"/></g><circle cx="12" cy="-138" r="11" fill="#8d5a3c"/><circle cx="32" cy="-136" r="10" fill="#9a6a4a"/></g>
+ </defs>
+ <path fill="url(#sky)" d="M0 0H1600V950H0Z"/>
+ <circle cx="1250" cy="180" r="80" fill="#ffeeb0"/>
+ <use href="#cloud" x="150" y="130"/><use href="#cloud" x="1330" y="250"/><use href="#cloud" transform="translate(860 80) scale(.66)"/>
+ <path fill="url(#sea)" d="M0 430H1600V800H0Z"/>
+ <path fill="#e9f8f8" opacity=".7" d="M120 470h180v8H120zM700 505h240v8H700zM1180 462h160v8h-160zM420 560h200v8H420z"/>
+ <path fill="#9cc7b0" filter="url(#soft)" d="M1220 434Q1300 350 1390 392Q1450 366 1530 434Z"/>
+ <path fill="#fff6e0" filter="url(#soft)" d="M330 420l44-86 6 92zM330 424h80l-16 20h-48z"/>
+ <path fill="url(#sand)" filter="url(#soft)" d="M0 640Q420 580 800 630T1600 610V950H0Z"/>
+ <use href="#palm" x="90" y="720"/><use href="#palm" transform="translate(1510 700) scale(-1 1)"/><use href="#palm" transform="translate(40 900) scale(1.4)"/>
+ <g fill="#fff3d6"><circle cx="300" cy="820" r="9"/><circle cx="1180" cy="780" r="7"/><circle cx="640" cy="900" r="10"/></g>
+</svg>
